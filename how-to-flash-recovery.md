@@ -11,12 +11,15 @@
    Select and flash it from your custom recovery.
 
 4. **Wait for the process to complete**  
-   Flashing may take a while — any errors during this step are generally fine.
+   Flashing may take a while 
 
-5. **Reboot to recovery**  
+5. **Flash Gapps (optional)**   
+   flash gapps if the build vanilla and recommended download from MindTheGapps and BitGapps
+   
+7. **Reboot to recovery**  
   it will changed to oss recovery.
 
-6. **Reboot system**
+8. **Reboot system**
 
 ---
 
@@ -48,7 +51,10 @@
 6. **Wait for the process to complete**  
    Flashing may take a while — any errors during this step are generally fine.
 
-7. **Reboot system**
+7. **Flash Gapps (optional)**   
+   flash gapps if the build vanilla and recommended download from MindTheGapps and BitGapps
+   
+8. **Reboot system**
 
 ---
 
