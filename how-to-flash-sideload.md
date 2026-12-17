@@ -101,5 +101,5 @@ Your device should now boot into the new ROM. If it's your first boot, it may ta
 | Stuck at 47% | Wait — do not disconnect. This is expected behavior. |
 | Device not detected | Make sure USB debugging is enabled and drivers are installed. |
 | Sideload fails | Re-download the ROM zip and verify the file isn't corrupted. |
-
+| No play store | Flash Gapps after flashing the rom before rebooting to system. |
 ---
